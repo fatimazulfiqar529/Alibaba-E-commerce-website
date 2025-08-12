@@ -1,0 +1,9 @@
+.minus{
+    display: inline-block;
+    background-color:gray;
+    width: 95%;
+    height: 2px;
+}
+.link{
+    color:gray
+}

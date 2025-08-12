@@ -1,0 +1,33 @@
+<svg width="1440" height="1215" viewBox="0 0 1440 1215" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1440" height="813" transform="translate(0 0.762695)" fill="url(#paint0_linear_2151_9599)"/>
+<g clip-path="url(#clip0_2151_9599)">
+<g clip-path="url(#clip1_2151_9599)">
+<foreignObject x="8.81602" y="384.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_2_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 635.357 481.763)" fill="white" fill-opacity="0.2"/>
+<foreignObject x="-130.848" y="262.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_3_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 495.693 359.763)" fill="white" fill-opacity="0.2"/>
+<foreignObject x="-270.513" y="140.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_4_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 356.028 237.763)" fill="white" fill-opacity="0.2"/>
+<foreignObject x="706.757" y="384.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_5_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" x="804.357" y="481.763" width="528.941" height="930" rx="31" fill="white" fill-opacity="0.2"/>
+<foreignObject x="846.422" y="262.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_6_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" x="944.022" y="359.763" width="528.941" height="930" rx="31" fill="white" fill-opacity="0.2"/>
+<foreignObject x="986.086" y="140.163" width="724.141" height="1125.2"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(48.8px);clip-path:url(#bgblur_7_2151_9599_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="97.6" x="1083.69" y="237.763" width="528.941" height="930" rx="31" fill="white" fill-opacity="0.2"/>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_2_2151_9599_clip_path" transform="translate(-8.81602 -384.163)"><rect width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 635.357 481.763)"/>
+</clipPath><clipPath id="bgblur_3_2151_9599_clip_path" transform="translate(130.848 -262.163)"><rect width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 495.693 359.763)"/>
+</clipPath><clipPath id="bgblur_4_2151_9599_clip_path" transform="translate(270.513 -140.163)"><rect width="528.941" height="930" rx="31" transform="matrix(-1 0 0 1 356.028 237.763)"/>
+</clipPath><clipPath id="bgblur_5_2151_9599_clip_path" transform="translate(-706.757 -384.163)"><rect x="804.357" y="481.763" width="528.941" height="930" rx="31"/>
+</clipPath><clipPath id="bgblur_6_2151_9599_clip_path" transform="translate(-846.422 -262.163)"><rect x="944.022" y="359.763" width="528.941" height="930" rx="31"/>
+</clipPath><clipPath id="bgblur_7_2151_9599_clip_path" transform="translate(-986.086 -140.163)"><rect x="1083.69" y="237.763" width="528.941" height="930" rx="31"/>
+</clipPath><linearGradient id="paint0_linear_2151_9599" x1="720" y1="0" x2="720" y2="813" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF9509" stop-opacity="0"/>
+<stop offset="0.3125" stop-color="#FF9509"/>
+<stop offset="0.653846" stop-color="#FFC374"/>
+<stop offset="1" stop-color="#FF9509"/>
+</linearGradient>
+<clipPath id="clip0_2151_9599">
+<rect width="1440" height="576" fill="white" transform="translate(0 237.763)"/>
+</clipPath>
+<clipPath id="clip1_2151_9599">
+<rect width="1439.71" height="1174" fill="white" transform="translate(0 237.763)"/>
+</clipPath>
+</defs>
+</svg>

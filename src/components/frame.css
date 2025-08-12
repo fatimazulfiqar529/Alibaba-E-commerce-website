@@ -1,0 +1,55 @@
+.custom{
+           font-family: 'Plus Jakarta Sans';
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 28px;
+    letter-spacing: 0%;
+    width: 40%;
+    text-align: center;
+    color: #1E1E1E;
+}
+.brand img{
+    height: auto;
+    width: auto;
+}
+
+.gray{
+   color:gray;
+    border: 2px gray;
+    font-size: 8px;
+}
+#black{
+    color:black;
+    border: 2px black;
+    font-size: 10px;
+}
+.image-con {
+  position: relative;
+}
+.left {
+  position: absolute;
+  top: 45%;             
+  right: 94%;            
+ height: 7vh;
+width: 3vw;
+  background-color: transparent;
+  border: 1px solid black;
+  color: black;
+  border-radius: 50%;
+
+}
+.right{
+color:black;
+background-color: transparent;
+border: 1px solid black;
+border-radius: 50%;
+position: absolute;
+top:45%;
+left: 97%;
+height: 7vh;
+width: 3vw;
+}
+.fourth{
+    height: auto;
+    width: 20%;
+}

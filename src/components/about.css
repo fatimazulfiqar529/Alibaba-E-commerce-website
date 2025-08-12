@@ -1,0 +1,26 @@
+.icon{
+    width: 20%;
+}
+.image{
+    width: 1500px;
+}
+.relate{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: black;
+}
+.par{
+    font-family: 'Plus Jakarta Sans';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: black;
+}
+.image img{
+    width: auto;
+    height: auto;
+}

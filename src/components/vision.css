@@ -1,0 +1,22 @@
+.vision{
+    background-color: #FF9509;
+    color:black;
+}
+#motto{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: black;
+}
+#update{
+    font-family: 'Plus Jakarta Sans';
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: black;
+    text-align: center;
+    width: 44%;
+}
